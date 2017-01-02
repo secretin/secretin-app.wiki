@@ -14,4 +14,4 @@ REACT_APP_API_SECRETIN=https://api.your-secret-in.me yarn build
 
 REACT_APP_API_SECRETIN should define your secretin api server (default is http://devapi.secret-in.me:3000)
 
-This will create a build directory you have to serve via an HTTP server.
+This will create a build directory you have to serve via an HTTP server (see https://github.com/secretin/secretin-app/wiki/How-to-setup-the-app).
