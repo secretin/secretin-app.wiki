@@ -15,5 +15,3 @@ REACT_APP_API_SECRETIN=https://api.your-secret-in.me yarn build
 REACT_APP_API_SECRETIN should define your secretin api server (default is http://devapi.secret-in.me:3000)
 
 This will create a build directory you have to serve via an HTTP server.
-
-Be carefull to use secure origin to host the files (localhost for dev or https server) see https://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features
