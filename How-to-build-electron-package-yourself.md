@@ -1,5 +1,3 @@
-Ensure you are on the electron branch (waiting for merge on master)
-
 ### Installing yarn
 
 Follow the official yarn documentation : https://yarnpkg.com/en/docs/install
